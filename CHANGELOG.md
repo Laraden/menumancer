@@ -6,6 +6,12 @@ Full notes for every version: [Releases](https://github.com/Laraden/menumancer/r
 
 <!-- Add each new version here and in CHANGELOG.ru.md. -->
 
+## 1.5.0
+
+The video background is back in the main menu after Dota's Dark Carnival update. “Treasure button” is now “Event button”: Valve’s
+“View Event” button in the center, on the right or off. Report a problem builds an archive for Telegram or Discord, and FFmpeg is
+found after “Download” and “Browse” without a restart.
+
 ## 1.4.1
 
 Updates write the new version into the same file, so the app's desktop icon stays in place (from the next update on). The

@@ -10,7 +10,7 @@ The “New background” button opens “Create”: a video or a Wallpaper Engin
 
 ## 2. In Dota now
 
-The card above the search shows what is in the game: the poster, the name, the music and the size. Its switches “What the menu shows” and “Treasure button” collect in the bar below and go into Dota with one “Apply” while the game is closed. “Remove from Dota” takes every Menumancer file out of Dota, and the menu is Valve's own again; your backgrounds stay in the library. Under “⋯”: reinstall, music, the background’s folder and launching Dota through Steam. Fold the card into a line and the app remembers it.
+The card above the search shows what is in the game: the poster, the name, the music and the size. Its switches “What the menu shows” and “Event button” collect in the bar below and go into Dota with one “Apply” while the game is closed. “Remove from Dota” takes every Menumancer file out of Dota, and the menu is Valve's own again; your backgrounds stay in the library. Under “⋯”: reinstall, music, the background’s folder and launching Dota through Steam. Fold the card into a line and the app remembers it.
 
 ## 3. Search and filters
 
@@ -26,7 +26,7 @@ The main button “Install” puts the background into Dota; for the one already
 
 ## 6. What the menu shows
 
-“With events” keeps the menu as it is in Dota, “No events” removes the event ads on the right, “Cinema” keeps only the background, the top bar and the bottom panels. The “Treasure button” is here too: bottom center or on the right, while Trove of Terror runs in Dota.
+“With events” keeps the menu as it is in Dota, “No events” removes the event ads on the right, “Cinema” keeps only the background, the top bar and the bottom panels. The “Event button” is here too: bottom center or on the right, while Dark Carnival runs in Dota.
 
 ## 7. Background music
 
