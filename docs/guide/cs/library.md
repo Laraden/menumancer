@@ -10,7 +10,7 @@ Tlačítko „Nové pozadí“ otevře sekci „Vytvořit“: z videa nebo tapet
 
 ## 2. Teď v Dotě
 
-Karta nad hledáním ukazuje, co je ve hře: plakát, název, hudbu a velikost. Přepínače „Co je vidět v menu“ a „Tlačítko pokladu“ se sbírají v pruhu dole a do Doty jdou jedním „Použít“, když je hra zavřená. „Odebrat z Doty“ odebere z Doty všechny soubory Menumancer a menu bude zase původní od Valve, pozadí v knihovně zůstanou. Pod „⋯“: nainstalovat znovu, hudba, složka pozadí a spuštění Doty přes Steam. Kartu lze sbalit do řádku a program si to zapamatuje.
+Karta nad hledáním ukazuje, co je ve hře: plakát, název, hudbu a velikost. Přepínače „Co je vidět v menu“ a „Tlačítko události“ se sbírají v pruhu dole a do Doty jdou jedním „Použít“, když je hra zavřená. „Odebrat z Doty“ odebere z Doty všechny soubory Menumancer a menu bude zase původní od Valve, pozadí v knihovně zůstanou. Pod „⋯“: nainstalovat znovu, hudba, složka pozadí a spuštění Doty přes Steam. Kartu lze sbalit do řádku a program si to zapamatuje.
 
 ## 3. Hledání a filtry
 
@@ -26,7 +26,7 @@ Hlavní tlačítko „Nainstalovat“ dá pozadí do Doty, u toho, které už ta
 
 ## 6. Co je vidět v menu
 
-„S událostmi“ nechá menu jako v Dotě, „Bez událostí“ odstraní vpravo reklamu na události, „Kino“ nechá jen pozadí, horní lištu a spodní panely. Je tu i „Tlačítko pokladu“: dole uprostřed nebo vpravo, dokud v Dotě běží Trove of Terror.
+„S událostmi“ nechá menu jako v Dotě, „Bez událostí“ odstraní vpravo reklamu na události, „Kino“ nechá jen pozadí, horní lištu a spodní panely. Je tu i „Tlačítko události“: dole uprostřed nebo vpravo, dokud v Dotě běží Dark Carnival.
 
 ## 7. Hudba pozadí
 
