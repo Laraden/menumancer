@@ -6,6 +6,13 @@ Full notes for every version: [Releases](https://github.com/Laraden/menumancer/r
 
 <!-- Add each new version here and in CHANGELOG.ru.md. -->
 
+## 1.5.1
+
+Fix for Dota's update of December 8 (Dark Carnival, act 2): with a Menumancer background Dota stopped at start with “Unable to find
+child 'DarkCarnivalDashboard2'”. Update the app and keep Dota closed: your background reinstalls itself. If Valve changes the event
+menu again, the app keeps Valve's event background instead of breaking Dota. “Open website” sits under “View Event”, and important
+updates open the update window by themselves.
+
 ## 1.5.0
 
 The video background is back in the main menu after Dota's Dark Carnival update. “Treasure button” is now “Event button”: Valve’s
