@@ -6,6 +6,11 @@ Full notes for every version: [Releases](https://github.com/Laraden/menumancer/r
 
 <!-- Add each new version here and in CHANGELOG.ru.md. -->
 
+## 1.5.2
+
+Fix for Dota's update of December 10 (Dark Carnival, act 2 part 2): your video background works on the event screen again. Update the
+app and keep Dota closed: your background reinstalls itself. “Read comic” sits next to “Open website” right under “View Event”.
+
 ## 1.5.1
 
 Fix for Dota's update of December 8 (Dark Carnival, act 2): with a Menumancer background Dota stopped at start with “Unable to find
